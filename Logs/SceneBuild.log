@@ -1,0 +1,51 @@
+Unity Editor version:    2022.3.20f1 (61c2feb0970d)
+Branch:                  2022.3/release
+Build type:              Release
+Batch mode:              YES
+macOS version:           Version 26.4.1 (Build 25E253)
+Darwin version:          25.4.0
+Architecture:            arm64
+Running under Rosetta:   NO
+Available memory:        16384 MB
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to the License Client on channel: "LicenseClient-stojke" at "2026-05-10T17:37:18.216843Z"
+[Licensing::Client] Error: Code 10 while verifying Licensing Client signature (process Id: 11063, path: "/Applications/Unity Hub.app/Contents/Frameworks/UnityLicensingClient_V1.app/Contents/MacOS/Unity.Licensing.Client")
+[Licensing::Module] Error: LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              851b6fcb3c534806b8f80c9fc919d7e6
+  Correlation Id:          ac5e0b56ae8fb625bd0ef01cb3186f42
+  External correlation Id: 9128132552759966122
+  Machine Id:              d87odwuLozlPnhi/OR12x5sc/HM=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-stojke" (connect: 0.00s, validation: 0.01s, handshake: 0.32s)
+[Licensing::IpcConnector] Successfully connected to the License Notification on channel: "LicenseClient-stojke-notifications" at "2026-05-10T17:37:18.551418Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully updated license
+[Licensing::Client] Successfully resolved entitlements
+[Licensing::Module] Serial number assigned to: "F4-J363-QYK7-QCD5-UQJ8-XXXX"
+Pro License: NO
+Launching external process: /Applications/Unity/Hub/Editor/2022.3.20f1/Unity.app/Contents/Resources/PackageManager/Server/UnityPackageManager
+
+COMMAND LINE ARGUMENTS:
+/Applications/Unity/Hub/Editor/2022.3.20f1/Unity.app/Contents/MacOS/Unity
+-batchmode
+-quit
+-projectPath
+/Users/stojke/Desktop/CubeCoinRunner
+-executeMethod
+CubeCoinRunnerSceneBuilder.BuildDemoScene
+-logFile
+/Users/stojke/Desktop/CubeCoinRunner/Logs/SceneBuild.log
+Successfully changed project path to: /Users/stojke/Desktop/CubeCoinRunner
+/Users/stojke/Desktop/CubeCoinRunner
+It looks like another Unity instance is running with this project open.
+
+Multiple Unity instances cannot open the same project.
+
+Project: /Users/stojke/Desktop/CubeCoinRunner
+Fatal Error! It looks like another Unity instance is running with this project open.
+
+Multiple Unity instances cannot open the same project.
+
+Project: /Users/stojke/Desktop/CubeCoinRunner
+[Package Manager] Server::Kill -- Server was shutdown
